@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff3f8">
+<title>A Little Birthday Journey for Ifra 🎀</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--pink:#df82aa;--deep:#a94f7b;--ink:#67485a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 15%,#ffe0ed,transparent 30%),radial-gradient(circle at 90% 85%,#e9e0ff,transparent 32%),linear-gradient(135deg,#fff7fa,#fffaf5 55%,#f7f2ff);overflow-x:hidden}
+header{max-width:950px;margin:auto;padding:20px;display:flex;justify-content:space-between;align-items:center;color:#a66d89;font-size:.8rem;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}
+button{font:inherit;cursor:pointer}.music{border:1px solid #f0d9e5;background:#ffffffb8;border-radius:30px;padding:9px 13px;color:#9d6482}
+main{width:min(680px,calc(100% - 28px));margin:12px auto 0;position:relative;z-index:1}.progress{display:flex;align-items:center;gap:10px;font-size:.68rem;color:#b18ca1;margin:0 auto 20px;max-width:560px}.track{height:5px;background:#f2dfe8;border-radius:9px;flex:1;overflow:hidden}.fill{height:100%;width:20%;background:linear-gradient(90deg,#e99abd,#c8a0dc);transition:.4s}
+.screen{display:none;animation:enter .45s ease}.screen.active{display:block}.card{padding:34px clamp(18px,5vw,42px);border:1px solid #fff;background:#ffffffd9;border-radius:28px;text-align:center;box-shadow:0 22px 65px #b0709624;backdrop-filter:blur(10px)}
+.kicker{font-size:.67rem;letter-spacing:.18em;font-weight:bold;color:#bd83a1}.small{font-size:.7rem;margin:10px 0 5px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif}h1{font-size:clamp(2.8rem,9vw,4rem);line-height:1.1;color:var(--deep);margin:0}h2{font-size:clamp(1.8rem,5vw,2.5rem);color:var(--deep);margin:10px 0}h3{color:#925a78}
+.pink{color:#e18db4}.lead,.muted{color:#896e7e;line-height:1.7;max-width:500px;margin:12px auto 18px}.muted{font-size:.9rem;color:#967b8b}
+.cake{height:175px;width:220px;margin:10px auto;position:relative;display:grid;place-items:end center}.cakebody{width:130px;height:75px;border-radius:12px 12px 20px 20px;background:linear-gradient(90deg,#efa0bf,#ffd2e1,#ef9cbd);position:absolute;bottom:15px;display:flex;justify-content:space-evenly;align-items:center;color:white;font-size:22px}.icing{position:absolute;bottom:77px;width:130px;height:25px;border-radius:50%;background:#fff0f6;border-bottom:5px solid #f5bfd5}.top{position:absolute;bottom:89px;width:130px;height:20px;border-radius:50%;background:#ffe7f0}.plate{position:absolute;bottom:7px;width:155px;height:15px;border-radius:50%;background:#e6dcff;box-shadow:0 5px #d3c7f1}.candle{position:absolute;bottom:105px;width:7px;height:28px;background:repeating-linear-gradient(135deg,#fff 0 4px,#d98bb2 4px 8px);z-index:2}.flame{position:absolute;bottom:131px;width:10px;height:15px;background:#ffc76b;border-radius:80% 0 80% 80%;transform:rotate(-45deg);z-index:3;box-shadow:0 0 16px #ffd98d;animation:flicker .8s infinite alternate}.deco{position:fixed;z-index:0;pointer-events:none;color:#d98eb2;opacity:.35;animation:float 8s ease-in-out infinite}.d1{left:7%;top:17%;font-size:28px}.d2{right:9%;top:23%;font-size:25px;animation-delay:1s}.d3{left:13%;bottom:15%;font-size:24px;animation-delay:2s}.d4{right:13%;bottom:12%;font-size:30px;animation-delay:3s}
+.primary{border:0;border-radius:30px;padding:14px 27px;color:white;background:linear-gradient(110deg,#e58ab2,#c17dbb);box-shadow:0 9px 22px #ca70a040;font-weight:bold;transition:.2s}.primary:hover{transform:translateY(-2px)}.tiny{font-size:.73rem;color:#bd9aad;margin:18px 0 0}
+.meta{display:flex;justify-content:space-between;color:#b27c99;font-size:.67rem;font-weight:bold;letter-spacing:.08em;margin:22px 0 10px}.panel{border:1px solid #f3dce8;border-radius:20px;padding:20px;background:linear-gradient(145deg,#fff9fc,#fffdfb)}.emoji{font-size:2rem}.panel h3{font-size:1.3rem;margin:8px 0 17px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.answer{border:1px solid #efd9e5;background:white;color:#79586c;padding:13px 10px;border-radius:13px}.answer:hover:not(:disabled){background:#fff4f8;border-color:#d88db0}.answer:disabled{cursor:default}.answer.good{background:#f0fff4;border-color:#8cc8a2;color:#39734c}.answer.bad{background:#fff2f4;border-color:#e8a5b5;color:#a34e65}.feedback{min-height:24px;color:#a45e83;font-weight:bold;font-size:.87rem;margin:14px 0 0}.hidden{display:none!important}
+.memorygrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left;margin:20px 0}.memory{border-radius:17px;padding:16px;min-height:160px}.memory:nth-child(1){background:#fff0f5}.memory:nth-child(2){background:#f1edff}.memory:nth-child(3){background:#fff7e9}.memory:nth-child(4){background:#eef8f1}.memory .icon{font-size:1.6rem}.tag{display:block;color:#b17c98;font-size:.57rem;font-weight:bold;letter-spacing:.12em;margin:8px 0}.memory h3{font-size:1rem;margin:6px 0}.memory p{font-size:.78rem;line-height:1.55;color:#876e7c;margin:0}
+.paper{max-width:490px;text-align:left;margin:20px auto;padding:22px 25px;background:linear-gradient(135deg,#fffaf0,#fff7fa);border:1px solid #f2e4d9;border-radius:8px 17px 17px 8px;box-shadow:5px 7px #f4e5ed}.paper p{font-size:.9rem;line-height:1.8;color:#765c6c}.paper .hello{font:1.3rem 'Playfair Display',serif;color:#a4517a}.paper .sign{color:#b45182;font-weight:bold}
+.giftbtn{display:block;position:relative;margin:18px auto;width:190px;height:170px;border:0;background:transparent}.boxgift{position:absolute;left:27px;bottom:10px;width:136px;height:105px;background:linear-gradient(110deg,#ed9abd,#d978a6);border-radius:8px 8px 16px 16px;box-shadow:inset -9px -8px #a044741f,0 13px 25px #be6e9633;transition:.5s}.lid{position:absolute;left:-7px;top:-19px;width:150px;height:29px;background:#f3a9c7;border-radius:8px;transition:.5s}.ribbonv{position:absolute;left:55px;top:0;height:100%;width:25px;background:#fff0b8}.ribbonh{position:absolute;left:0;top:37px;width:100%;height:19px;background:#fff0b8}.bow{position:absolute;z-index:2;left:53px;top:-47px;font-size:48px;color:#fff0b8;transform:rotate(90deg)}.giftbtn.open .lid{transform:translate(14px,-38px) rotate(18deg)}.giftbtn.open .boxgift{transform:translateY(12px) scale(.9);opacity:.4}.reveal{max-width:420px;margin:10px auto;animation:enter .7s}.reveal .bigcake{font-size:3rem}.reveal h3{font-size:1.8rem;color:#b65383}.reveal p{line-height:1.7;color:#846b7a}.stamp{display:inline-block;border:1px dashed #d88bad;border-radius:30px;padding:8px 14px;color:#b65383;font-size:.65rem;font-weight:bold;letter-spacing:.13em;transform:rotate(-3deg);margin:8px}.secondary{display:block;margin:12px auto 0;border:1px solid #e9c8d9;background:#fff6fa;color:#a45e83;border-radius:30px;padding:11px 18px;font-weight:bold}
+footer{text-align:center;color:#b995aa;font-size:.6rem;letter-spacing:.15em;padding:22px}
+.confetti{position:fixed;top:-15px;z-index:10;width:9px;height:13px;pointer-events:none;animation:fall linear forwards}
+@keyframes enter{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}@keyframes float{50%{transform:translateY(-20px) rotate(12deg)}}@keyframes flicker{to{transform:rotate(-38deg) scale(1.1);opacity:.8}}@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(720deg)}}
+@media(max-width:540px){header{padding:15px 13px;font-size:.65rem}.card{padding:27px 17px;border-radius:23px}.answers{grid-template-columns:1fr}.memorygrid{gap:8px}.memory{padding:12px;min-height:175px}.memory p{font-size:.74rem}.progress{font-size:.58rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="deco d1">♡</div><div class="deco d2">✦</div><div class="deco d3">✿</div><div class="deco d4">♡</div>
+<header><span>♡ A LITTLE BIRTHDAY JOURNEY</span><button class="music" id="musicBtn">♫ <span id="musicText">Play music</span></button></header>
+<main>
+<div class="progress"><div class="track"><div class="fill" id="fill"></div></div><span id="step">A little surprise · 1 of 5</span></div>
+
+<section class="screen active" id="welcome"><div class="card">
+<div class="kicker">✧ A LITTLE SURPRISE ✧</div>
+<div class="cake" aria-hidden="true"><div class="flame"></div><div class="candle"></div><div class="top"></div><div class="icing"></div><div class="cakebody">♡　♡　♡</div><div class="plate"></div></div>
+<div class="kicker small">psst... this is for you</div><h1>Hey, Ifra! <span class="pink">♡</span></h1>
+<p class="lead">Someone has prepared a little surprise just for you...</p><p><b>Are you ready, birthday girl?</b></p>
+<button class="primary" id="start">Let's begin ✧</button><p class="tiny">Made with a little extra love ♡</p>
+</div></section>
+
+<section class="screen" id="quiz"><div class="card">
+<div class="kicker">ROUND ONE · BESTIE CHECK</div><h2>Let's see what you've got! 😌</h2><p class="muted">No pressure, Ifra. Your bestie is definitely not judging. (Maybe a little.)</p>
+<div class="meta"><span id="qcount">QUESTION 1 / 5</span><span id="score">Bestie points: 0</span></div>
+<div class="panel"><div class="emoji" id="emoji">🧁</div><h3 id="question"></h3><div class="answers" id="answers"></div><p class="feedback" id="feedback" aria-live="polite"></p></div>
+<button class="primary hidden" id="next">Next question →</button>
+</div></section>
+
+<section class="screen" id="memories"><div class="card">
+<div class="kicker">ROUND TWO · LITTLE THINGS</div><h2>A tiny trip down memory lane <span class="pink">♡</span></h2>
+<p class="muted">No photographs needed. Some memories deserve words, doodles and a permanent place in the heart.</p>
+<div class="paper" style="text-align:center;padding:13px" id="scoreNote">Your bestie points will appear here.</div>
+<div class="memorygrid">
+<article class="memory"><span class="icon">☁️</span><span class="tag">THE LITTLE MOMENTS</span><h3>Random conversations</h3><p>Those chats that start with “just one thing” and somehow become a whole event.</p></article>
+<article class="memory"><span class="icon">🍓</span><span class="tag">THE LAUGHTER</span><h3>Uncontrollable giggles</h3><p>The kind of laughter where explaining the joke would make it less funny.</p></article>
+<article class="memory"><span class="icon">🌷</span><span class="tag">THE SUPPORT</span><h3>Showing up</h3><p>Through ordinary days, chaotic days and all the days in between. That matters.</p></article>
+<article class="memory"><span class="icon">✨</span><span class="tag">THE NEXT CHAPTER</span><h3>More memories ahead</h3><p>More stories to collect, more silly moments and more reasons to smile.</p></article>
+</div><button class="primary" id="letterBtn">There's a letter for you ♡</button>
+</div></section>
+
+<section class="screen" id="letter"><div class="card">
+<div class="kicker">A NOTE FROM YOUR BESTIE</div><div style="font-size:2.7rem;margin:12px">💌</div><h2>A little letter for Ifra</h2>
+<div class="paper">
+<p class="hello">Dear Ifra,</p>
+<p>Happy Birthday to one of the loveliest people in my life! 💗</p>
+<p>I hope this new chapter brings you peaceful days, big smiles, unexpected happiness and everything your heart has been wishing for.</p>
+<p>Thank you for being you — for the laughs, the conversations, the little moments and the memories that make friendship feel so special. I hope you never forget how much you matter and how deserving you are of good things.</p>
+<p>Keep being your wonderfully unique self. May this year be full of growth, beautiful surprises, exciting adventures and countless reasons to smile.</p>
+<p class="sign">With lots of love,<br>Your bestie ♡</p>
+</div><p class="muted">You can personalize this letter by editing the text in this HTML file.</p>
+<button class="primary" id="giftBtn">One last surprise... 🎁</button>
+</div></section>
+
+<section class="screen" id="gift"><div class="card">
+<div class="kicker">THE FINAL SURPRISE</div><h2>A gift, just for you <span class="pink">♡</span></h2><p class="muted">You've made it to the end, birthday girl. Tap your gift to open it!</p>
+<button class="giftbtn" id="openGift" aria-label="Open your birthday gift"><span style="position:absolute;left:0;top:35px;color:#e2b65e;font-size:25px">✦</span><span class="boxgift"><span class="lid"></span><span class="ribbonv"></span><span class="ribbonh"></span><span class="bow">∞</span></span><span style="position:absolute;right:0;top:18px;color:#e2b65e;font-size:25px">✧</span></button>
+<p id="giftHint"><b>Tap the gift 🎀</b></p>
+<div class="reveal hidden" id="reveal"><div class="bigcake">🎂</div><h3>Happiest Birthday, Ifra!</h3><p>May your days be soft, your dreams be big, your cake be delicious and your happiness be endless. You deserve all the lovely things. 💗</p><div class="stamp">YOU ARE SO LOVED ♡</div><button class="secondary" id="replay">Replay the journey ↻</button></div>
+</div></section>
+<footer>A LITTLE WEBSITE · A LOT OF LOVE ♡</footer>
+</main>
+
+<script>
+const questions=[
+{e:"🧁",q:"What's the most important birthday rule?",a:["Share the cake equally","The birthday girl gets the biggest slice","No cake, no party","All of the above"],c:3,r:["A fair answer... but it's HER birthday! 😄","Correct energy. Birthday privileges are real! 👑","A bold rule. We respect it. 😂","Exactly! You understand birthday law. 🎂"]},
+{e:"😂",q:"If we say 'just 5 minutes', what does that usually mean?",a:["Exactly 5 minutes","At least 30 minutes","A whole new adventure","Time is a social construct"],c:3,r:["Wow, so punctual! Suspicious. 👀","That sounds more realistic. 😂","And somehow the best stories happen!","You know the vibe. Bestie-level answer! 💅"]},
+{e:"💬",q:"What's the best kind of conversation?",a:["Deep life talks","Random nonsense","Laughing at things nobody else gets","All of these"],c:3,r:["Deep talks are special. 💗","Random nonsense is an art form.","The inside jokes are undefeated!","Correct. Friendship comes in every conversation. ♡"]},
+{e:"🎁",q:"What should Ifra receive on her birthday?",a:["Lots of happiness","All her dream wishes","Unlimited cake","EVERYTHING. Obviously."],c:3,r:["Definitely deserved. 🌷","May every good wish find you. ✨","A very important requirement. 🍰","The only acceptable answer! 💖"]},
+{e:"👑",q:"Who is today's main character?",a:["The cake","The decorations","The birthday girl: IFRA","The person who made this website"],c:2,r:["The cake is a strong supporting character. 😂","The decorations understood the assignment.","YES! Main character energy! 👑","Nice try. Today belongs to Ifra! 😌"]}
+];
+let index=0,points=0,answered=false,audio=null,musicTimer=null,musicOn=false;
+const ids=["welcome","quiz","memories","letter","gift"];
+function show(id){ids.forEach((s,i)=>{document.getElementById(s).classList.toggle("active",s===id);if(s===id){document.getElementById("fill").style.width=((i+1)*20)+"%";document.getElementById("step").textContent=`A little surprise · ${i+1} of 5`;}});window.scrollTo({top:0,behavior:"smooth"});}
+function render(){answered=false;let q=questions[index];document.getElementById("qcount").textContent=`QUESTION ${index+1} / ${questions.length}`;document.getElementById("score").textContent=`Bestie points: ${points}`;document.getElementById("emoji").textContent=q.e;document.getElementById("question").textContent=q.q;document.getElementById("feedback").textContent="";document.getElementById("next").classList.add("hidden");let area=document.getElementById("answers");area.replaceChildren();q.a.forEach((answer,i)=>{let b=document.createElement("button");b.className="answer";b.textContent=answer;b.onclick=()=>choose(i);area.appendChild(b);});}
+function choose(n){if(answered)return;answered=true;let q=questions[index];[...document.querySelectorAll(".answer")].forEach((b,i)=>{b.disabled=true;if(i===q.c)b.classList.add("good");if(i===n&&n!==q.c)b.classList.add("bad");});if(n===q.c)points++;document.getElementById("score").textContent=`Bestie points: ${points}`;document.getElementById("feedback").textContent=q.r[n];let next=document.getElementById("next");next.textContent=index===questions.length-1?"See your result ♡":"Next question →";next.classList.remove("hidden");}
+document.getElementById("start").onclick=()=>{show("quiz");render();};
+document.getElementById("next").onclick=()=>{if(index<questions.length-1){index++;render();}else{document.getElementById("scoreNote").textContent=`You collected ${points} out of ${questions.length} bestie points! ${points>=4?"Bestie expert status: unlocked. 🏆":"A perfect excuse for another cake date. 🍰"}`;show("memories");}};
+document.getElementById("letterBtn").onclick=()=>show("letter");
+document.getElementById("giftBtn").onclick=()=>show("gift");
+function confetti(n=100){let colors=["#e98db4","#c9a4e8","#f7c96c","#a9d9bd","#f4a7a7"];for(let i=0;i<n;i++){let p=document.createElement("i");p.className="confetti";p.style.left=Math.random()*100+"vw";p.style.background=colors[Math.floor(Math.random()*colors.length)];p.style.borderRadius=Math.random()>.5?"50%":"2px";p.style.setProperty("--drift",(Math.random()-.5)*220+"px");p.style.animationDuration=2.5+Math.random()*2.5+"s";document.body.appendChild(p);setTimeout(()=>p.remove(),5200);}}
+document.getElementById("openGift").onclick=()=>{let b=document.getElementById("openGift");if(b.classList.contains("open"))return;b.classList.add("open");document.getElementById("giftHint").textContent="Surprise! 🎉";document.getElementById("reveal").classList.remove("hidden");confetti(120);};
+document.getElementById("replay").onclick=()=>{index=0;points=0;document.getElementById("openGift").classList.remove("open");document.getElementById("giftHint").innerHTML="<b>Tap the gift 🎀</b>";document.getElementById("reveal").classList.add("hidden");show("welcome");};
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,1046.5];
+function playTune(){if(!audio||!musicOn)return;let now=audio.currentTime;melody.forEach((f,i)=>{let o=audio.createOscillator(),g=audio.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(.0001,now+i*.22);g.gain.exponentialRampToValueAtTime(.065,now+i*.22+.035);g.gain.exponentialRampToValueAtTime(.0001,now+i*.22+.42);o.connect(g);g.connect(audio.destination);o.start(now+i*.22);o.stop(now+i*.22+.45);});}
+document.getElementById("musicBtn").onclick=async()=>{let AC=window.AudioContext||window.webkitAudioContext;if(!AC){alert("Audio is not supported in this browser.");return;}if(!audio)audio=new AC();if(!musicOn){await audio.resume();musicOn=true;document.getElementById("musicText").textContent="Pause music";playTune();musicTimer=setInterval(playTune,1900);}else{musicOn=false;clearInterval(musicTimer);await audio.suspend();document.getElementById("musicText").textContent="Play music";}};
+show("welcome");
+</script>
+</body>
+</html>
